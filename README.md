@@ -1,6 +1,6 @@
 # 📱 DoService Android App
 
-An Android application for **managing service tasks**, designed as a **mobile extension of the [DoService Web Application (Spring Boot)](https://github.com/username/doservice)**.  
+An Android application for **managing service tasks**, designed as a **mobile extension of the [DoService Web Application (Spring Boot)](https://github.com/lnikolal/DoService-APP)**.  
 It serves as the Android counterpart of the admin panel, enabling **admin** and **manager** users to view, edit, and create service tasks through an intuitive mobile interface.
 
 ---
