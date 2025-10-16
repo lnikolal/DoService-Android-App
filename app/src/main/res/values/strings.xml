@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DoService</string>
+    <string name="prompt_service_type">Select Service Type</string>
+    <string name="prompt_task_status">Select Task Status</string>
+    <string name="dashboard_menu_title">Dashboard-Task</string>
+
+</resources>
